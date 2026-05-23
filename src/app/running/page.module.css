@@ -1,0 +1,48 @@
+.container {
+  padding-top: 3rem;
+  padding-bottom: 4rem;
+}
+
+.title {
+  font-family: var(--font-sans);
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 0.5rem;
+}
+
+.subtitle {
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  color: var(--text-secondary);
+  margin-bottom: 3rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-bottom: 3rem;
+}
+
+.stravaLinkWrapper {
+  display: flex;
+  justify-content: center;
+}
+
+.stravaLink {
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  color: var(--accent);
+  font-weight: 500;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  transition: opacity 200ms ease;
+}
+
+.stravaLink:hover {
+  opacity: 0.85;
+  text-decoration: underline;
+}

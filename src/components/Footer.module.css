@@ -1,0 +1,15 @@
+.footer {
+  border-top: 1px solid var(--border);
+  padding: 3rem 0;
+  margin-top: auto;
+  text-align: center;
+  transition: border-color 300ms ease;
+}
+
+.text {
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
+  color: var(--text-tertiary);
+  font-weight: 400;
+  letter-spacing: 0.02em;
+}

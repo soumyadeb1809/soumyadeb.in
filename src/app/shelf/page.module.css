@@ -1,0 +1,39 @@
+.container {
+  padding-top: 3rem;
+  padding-bottom: 4rem;
+}
+
+.title {
+  font-family: var(--font-sans);
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 0.5rem;
+}
+
+.subtitle {
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  color: var(--text-secondary);
+  margin-bottom: 3rem;
+}
+
+.yearSection {
+  margin-bottom: 3rem;
+}
+
+.yearHeading {
+  font-family: var(--font-sans);
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 1.25rem;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 0.5rem;
+}
+
+.entriesGrid {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
